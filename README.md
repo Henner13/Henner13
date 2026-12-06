@@ -23,7 +23,7 @@ name:      Henner Ignacio Martin Jaschke
 role:      Administrador de Sistemas Informáticos en Red
 stack:     DevOps / DevSecOps e IT
 interests: [offensive_security, defensive_security, automation, linux_hardening]
-status:    "Working from home"
+status:    "Focusing & Working hard"
 ```
 
 Administrador de sistemas, DevOps y hacker ético con experiencia en **Linux, redes, ciberseguridad y administración de sistemas**. Me muevo entre el lado ofensivo y el defensivo, tanto en Linux como en Windows, y me gusta cerrar el ciclo completo: **construir, desplegar, monitorizar y asegurar**.
