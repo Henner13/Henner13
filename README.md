@@ -19,11 +19,11 @@
 ## `> sudo cat about.me`
 
 ```yaml
-name:      Henner Ignacio Martin Jaschke
+name:      Henner Ignacio Martín Jaschke
 role:      Administrador de Sistemas Informáticos en Red
-stack:     DevOps / DevSecOps e IT
+stack:     DevOps / DevSecOps
 interests: [offensive_security, defensive_security, automation, linux_hardening]
-status:    " Working from home"
+status:    "Working from home"
 ```
 
 Administrador de sistemas, DevOps y hacker ético con experiencia en **Linux, redes, ciberseguridad y administración de sistemas**. Me muevo entre el lado ofensivo y el defensivo, tanto en Linux como en Windows, y me gusta cerrar el ciclo completo: **construir, desplegar, monitorizar y asegurar**.
@@ -71,27 +71,53 @@ Administrador de sistemas, DevOps y hacker ético con experiencia en **Linux, re
 
 ## `> ./featured_projects.sh`
 
-<div align="center">
+<table>
+<tr>
+<td width="33%" valign="top">
 
-<a href="https://github.com/Henner13/Conf_Server">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Henner13&repo=Conf_Server&theme=radical&bg_color=0d0221&title_color=00f0ff&icon_color=ff2a6d&text_color=c9d1d9&border_color=261447&hide_border=false" alt="Conf_Server"/>
-</a>
-<a href="https://github.com/Henner13/devops-lab-manager">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Henner13&repo=devops-lab-manager&theme=radical&bg_color=0d0221&title_color=00f0ff&icon_color=ff2a6d&text_color=c9d1d9&border_color=261447&hide_border=false" alt="devops-lab-manager"/>
-</a>
+### 🖥️ [Conf_Server](https://github.com/Henner13/Conf_Server)
+`// SERVER_CONFIG`
 
-<a href="https://github.com/Henner13/devops-control-center">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Henner13&repo=devops-control-center&theme=radical&bg_color=0d0221&title_color=00f0ff&icon_color=ff2a6d&text_color=c9d1d9&border_color=261447&hide_border=false" alt="devops-control-center"/>
-</a>
+Guía práctica para configurar **Ubuntu Server** y **Windows Server** paso a paso.
 
-</div>
+![Linux](https://img.shields.io/badge/Linux-0d0221?style=flat-square&logo=linux&logoColor=00f0ff)
+![Windows](https://img.shields.io/badge/Windows_Server-0d0221?style=flat-square&logo=windows&logoColor=00f0ff)
+
+[`> open repo`](https://github.com/Henner13/Conf_Server)
+
+</td>
+<td width="33%" valign="top">
+
+### 🧪 [devops-lab-manager](https://github.com/Henner13/devops-lab-manager)
+`// LAB_AUTOMATION`
+
+Gestión y automatización de laboratorios DevOps: crea, despliega y reinicia entornos de pruebas.
+
+![Docker](https://img.shields.io/badge/Docker-0d0221?style=flat-square&logo=docker&logoColor=00f0ff)
+![Ansible](https://img.shields.io/badge/Ansible-0d0221?style=flat-square&logo=ansible&logoColor=ff2a6d)
+
+[`> open repo`](https://github.com/Henner13/devops-lab-manager)
+
+</td>
+<td width="33%" valign="top">
+
+### 🛰️ [devops-control-center](https://github.com/Henner13/devops-control-center)
+`// MONITOR_&_CONTROL`
+
+Centro de control para monitorizar, auditar y operar infraestructura desde un único panel.
+
+![Python](https://img.shields.io/badge/Python-0d0221?style=flat-square&logo=python&logoColor=00f0ff)
+![Bash](https://img.shields.io/badge/Bash-0d0221?style=flat-square&logo=gnubash&logoColor=ff2a6d)
+
+[`> open repo`](https://github.com/Henner13/devops-control-center)
+
+</td>
+</tr>
+</table>
 
 ## `> neofetch --stats`
 
 <div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Henner13&show_icons=true&theme=radical&bg_color=0d0221&title_color=00f0ff&icon_color=ff2a6d&text_color=c9d1d9&border_color=261447&hide_border=false&hide_rank=false" alt="stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Henner13&layout=compact&theme=radical&bg_color=0d0221&title_color=00f0ff&text_color=c9d1d9&border_color=261447&langs_count=6" alt="top langs"/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Henner13&theme=radical&background=0d0221&ring=ff2a6d&fire=ff2a6d&currStreakLabel=00f0ff&sideLabels=00f0ff&border=261447&dates=c9d1d9" alt="streak"/>
 
@@ -99,12 +125,12 @@ Administrador de sistemas, DevOps y hacker ético con experiencia en **Linux, re
 
 ## `> ./roadmap --now`
 
-- [x] Linux(Ubuntu/Debian/RHEL) & Windows Server: configuración y hardening básico
+- [x] Linux & Windows Server: configuración y hardening básico
 - [x] Scripting y automatización (Bash, Python, PowerShell)
 - [x] CI/CD y despliegues automatizados con GitLab / GitHub Actions
 - [x] Infraestructura como código con Ansible
 - [ ] Orquestación con Kubernetes
-- [x] Prácticas de pentesting en laboratorios
+- [x] Prácticas de pentesting en laboratorio (Kali)
 
 ## `> ping contact`
 
@@ -116,7 +142,7 @@ Administrador de sistemas, DevOps y hacker ético con experiencia en **Linux, re
 
 <br/><br/>
 
-<sub>`// "Tu único límite eres tu." //`</sub>
+<sub>`// "El único límite eres tú." //`</sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f0ff,50:261447,100:0d0221&height=120&section=footer" width="100%" alt="footer"/>
 
