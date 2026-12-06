@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0221,50:261447,100:00f0ff&height=200&section=header&text=HENNER%20MARTIN&fontSize=58&fontColor=00f0ff&fontAlignY=38&desc=//%20SysAdmin%20%7C%20DevOps%20%7C%20Ethical%20Hacker&descSize=18&descColor=ff2a6d&descAlignY=60&animation=fadeIn" width="100%" alt="header"/>
 
 <a href="https://github.com/Henner13">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=00F0FF&center=true&vCenter=true&width=640&lines=%3E+whoami+%3A+Henner+Ignacio+Mart%C3%ADn+Jaschke;%3E+role+%3A+Sysadmin+%2B+DevOps+%2B+DevSecOps;%3E+focus+%3A+Linux+%C2%B7+Redes+%C2%B7+Ciberseguridad;%3E+status+%3A+automatizando+todo+lo+automatizable" alt="typing"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=00F0FF&center=true&vCenter=true&width=640&lines=%3E+whoami+%3A+Henner+Ignacio+Martin+Jaschke;%3E+role+%3A+Sysadmin+%2B+DevOps+%2B+DevSecOps;%3E+focus+%3A+Linux+%C2%B7+Redes+%C2%B7+Ciberseguridad;%3E+status+%3A+automatizando+todo+lo+automatizable" alt="typing"/>
 </a>
 
 <br/>
@@ -19,9 +19,9 @@
 ## `> sudo cat about.me`
 
 ```yaml
-name:      Henner Ignacio Martín Jaschke
+name:      Henner Ignacio Martin Jaschke
 role:      Administrador de Sistemas Informáticos en Red
-stack:     DevOps / DevSecOps
+stack:     DevOps / DevSecOps e IT
 interests: [offensive_security, defensive_security, automation, linux_hardening]
 status:    "Working from home"
 ```
@@ -125,7 +125,7 @@ Centro de control para monitorizar, auditar y operar infraestructura desde un ú
 
 ## `> ./roadmap --now`
 
-- [x] Linux & Windows Server: configuración y hardening básico
+- [x] Linux (Ubuntu/Debian/RHEL) & Windows Server: configuración y hardening básico
 - [x] Scripting y automatización (Bash, Python, PowerShell)
 - [x] CI/CD y despliegues automatizados con GitLab / GitHub Actions
 - [x] Infraestructura como código con Ansible
