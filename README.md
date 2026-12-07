@@ -119,7 +119,7 @@ Centro de control para monitorizar, auditar y operar infraestructura desde un ú
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Henner13&theme=radical&background=0d0221&ring=ff2a6d&fire=ff2a6d&currStreakLabel=00f0ff&sideLabels=00f0ff&border=261447&dates=c9d1d9" alt="streak"/>
+<img src="https://streak-stats.demolab.com/?user=Henner13&theme=radical&background=0d0221&ring=ff2a6d&fire=ff2a6d&currStreakLabel=00f0ff&sideLabels=00f0ff&border=261447&dates=c9d1d9&v=2" alt="streak"/>
 
 </div>
 
