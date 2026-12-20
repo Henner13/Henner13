@@ -18,13 +18,13 @@
 <text x="770" y="36" text-anchor="end" font-size="11" fill="#c9d1d9" opacity=".7">SYNC 2026-12-20 UTC</text>
 <line x1="30" y1="50" x2="770" y2="50" stroke="#261447" stroke-width="1"/>
 <text x="30" y="82" class="lbl">RACHA ACTUAL</text>
-<text x="30" y="124" class="num">1</text>
+<text x="30" y="124" class="num">2</text>
 <text x="30" y="142" class="unit">días</text>
 <text x="158" y="82" class="lbl">RACHA MÁXIMA</text>
 <text x="158" y="124" class="num">3</text>
 <text x="158" y="142" class="unit">días (1 año)</text>
 <text x="286" y="82" class="lbl">CONTRIBUCIONES</text>
-<text x="286" y="124" class="num">115</text>
+<text x="286" y="124" class="num">116</text>
 <text x="286" y="142" class="unit">último año</text>
 <text x="30" y="178" class="lbl">ACTIVIDAD // 20 SEMANAS</text>
 <rect x="30" y="190" width="12" height="11" rx="2" fill="#1a1033"><title>2026-08-03: 0</title></rect>
@@ -166,7 +166,7 @@
 <rect x="334" y="232" width="12" height="11" rx="2" fill="#1a1033"><title>2026-12-17: 0</title></rect>
 <rect x="334" y="246" width="12" height="11" rx="2" fill="#1a1033"><title>2026-12-18: 0</title></rect>
 <rect x="334" y="260" width="12" height="11" rx="2" fill="#2b1b63"><title>2026-12-19: 3</title></rect>
-<rect x="334" y="274" width="12" height="11" rx="2" fill="#1a1033"><title>2026-12-20: 0</title></rect>
+<rect x="334" y="274" width="12" height="11" rx="2" fill="#2b1b63"><title>2026-12-20: 1</title></rect>
 <line x1="410" y1="64" x2="410" y2="270" stroke="#261447" stroke-width="1"/>
 <text x="440" y="82" class="lbl">LENGUAJES // TOP 5</text>
 <text x="440" y="104" class="small">Python</text>
